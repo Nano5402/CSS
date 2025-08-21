@@ -1,0 +1,24 @@
+body{
+  background-color: rgb(70, 94, 50); 
+  font-family: Arial, sans-serif;
+  color: rgb(255, 0, 0);
+}
+body p{
+  font-size: 30px;
+  color: violet;
+  background-color: cadetblue;
+}
+#hola{
+  color: rgb(107, 205, 170);
+  font-size: 40px;
+}
+#hola{
+  color: rgb(21, 0, 255); /* Baja especificidad */
+  font-size: 50px;
+}
+body{
+  background-color: yellow;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 65px;
+  color: thistle;
+}
